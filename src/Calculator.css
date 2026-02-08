@@ -1,0 +1,64 @@
+.container {
+    width: 400px;
+}
+
+.screen {
+    height: 100px;
+    line-height: 100px;
+    padding: 0 20px;
+    font-size: 30px;
+    text-align: right;
+    background: #181e41;
+    color: white;
+    border: 1px solid rgb(92, 92, 92);
+    border-radius: 20px;
+    margin-bottom: 5px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+}
+
+.screen::-webkit-scrollbar {
+    display: none;
+}
+
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+button {
+    width: 100px;
+    height: 80px;
+    outline: none;
+    color: white;
+    background: #181e41;
+    cursor: pointer;
+    font-size: 25px;
+    border: 1px solid rgb(92, 92, blue92);
+    border-radius: 20px;
+    transition: all 0.4s ease-out;
+}
+
+.color {
+    background: rgb(0, 217, 255);
+    color: #181e41;
+    font-weight: bold;
+}
+
+.twoCol {
+    width: 200px;
+}
+
+button:hover {
+    background-color: #252e63;
+    transition: all 0.4s ease-out;
+    transform: scale(1.03);
+}
+
+.color:hover {
+    background-color: rgba(0, 217, 255, 0.808);
+    transition: all 0.4s ease-out;
+    transform: scale(1.03);
+}
